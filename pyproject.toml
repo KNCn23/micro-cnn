@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# Make the `microcnn` package importable when pytest is run from the repo root.
+pythonpath = ["."]
+testpaths = ["tests"]
