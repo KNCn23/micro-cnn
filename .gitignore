@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Data (downloaded on demand by microcnn/data.py)
+data/
+
+# C build artifacts
+c/demo
+*.o
+
+# OS
+.DS_Store
